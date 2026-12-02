@@ -9,7 +9,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-abhinav7903.github.io-00d28c?style=flat-square&logo=github&logoColor=white)](https://abhinav7903.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abhinav--ashish4-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-ashish4)
 [![GitHub](https://img.shields.io/badge/GitHub-abhinav7903-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abhinav7903)
-[![RansomTracker](https://img.shields.io/badge/Project-RansomTracker-ff4444?style=flat-square&logo=netlify&logoColor=white)](https://ransomtracker.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-abhinavashish4@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhinavashish4@gmail.com)
 
 </div>
@@ -23,7 +22,7 @@ Senior Software Engineer and **founding team member** at **Hornet Decentratech P
 I work primarily on **distributed backend systems**, **blockchain infrastructure**, and **crypto-forensics platforms** — taking systems from early design through to production deployment and scaling them under real-world constraints. My focus is on reliability, observability, and operational robustness.
 
 📍 Based in India &nbsp;·&nbsp; 📬 [abhinavashish4@gmail.com](mailto:abhinavashish4@gmail.com)<br>
-   Portfolio:- https://app.abhinavashish4.workers.dev/ <br>
+   Portfolio:- https://app.abhinavashish4.workers.dev/ <br> https://abhinav7903.github.io/Portfolio <br>
    Recent Working Project:- https://ransomtracker.netlify.app/
 
 ---
